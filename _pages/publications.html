@@ -1,0 +1,43 @@
+---
+layout: archive
+title: "Publications"
+description: "Journal articles and preprints by Vihaan Sahu on evidence synthesis, risk of bias assessment and research software."
+permalink: /publications/
+author_profile: true
+---
+
+{% if site.author.researchgate %}
+  <div class="wordwrap">You can also find my articles on <a href="{{ site.author.researchgate }}">my ResearchGate profile</a>.</div>
+{% endif %}
+
+{% for category in site.publication_category %}
+  {% assign entries = site.data.publications.items | where: "category", category[0] | sort: "date" | reverse %}
+  {% if entries.size > 0 %}
+    <h2>{{ category[1].title }}</h2><hr />
+    {% for post in entries %}
+      <div class="list__item">
+        <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+          <h2 class="archive__item-title" itemprop="headline">
+            {% if post.url %}<a href="{{ post.url }}" rel="permalink">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}
+          </h2>
+          <div class="archive__item-excerpt" itemprop="description">{{ post.citation }}</div>
+        </article>
+      </div>
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+<script type="application/ld+json">
+[
+{% for item in site.data.publications.items %}
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "name": {{ item.title | jsonify }},
+    "url": {{ item.url | jsonify }},
+    "datePublished": "{{ item.year }}",
+    "author": [{% for name in item.authors %}{ "@type": "Person", "name": {{ name | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}]
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]
+</script>

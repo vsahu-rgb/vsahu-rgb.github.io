@@ -1,0 +1,11 @@
+{% for post in include.items %}
+  <div class="list__item">
+    <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+      <h2 class="archive__item-title" itemprop="headline">
+        {% if post.url %}<a href="{{ post.url }}" rel="permalink">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}
+      </h2>
+      <p>{{ post.label }}{% if post.version %}, {{ post.version }}{% endif %}, {{ post.year }}{% if post.repo %} &middot; <a href="{{ post.repo }}">GitHub</a>{% endif %}</p>
+      <div class="archive__item-excerpt" itemprop="description">{{ post.description }}</div>
+    </article>
+  </div>
+{% endfor %}

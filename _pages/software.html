@@ -1,0 +1,27 @@
+---
+layout: archive
+title: "Software"
+description: "Open-source research software and datasets by Vihaan Sahu for evidence synthesis, including Critiplot, NOS-TLPlot, ReviewAid and RCT-Reviewer."
+permalink: /software/
+author_profile: true
+---
+
+<p>Open-source tools and datasets for evidence synthesis. Each entry links to its archived release on Zenodo or to the original record.</p>
+
+{% assign software = site.data.software.items | where: "kind", "software" | sort: "date" | reverse %}
+{% if software.size > 0 %}
+  <h2>Software</h2><hr />
+  {% include software-list.html items=software %}
+{% endif %}
+
+{% assign datasets = site.data.software.items | where: "kind", "dataset" | sort: "date" | reverse %}
+{% if datasets.size > 0 %}
+  <h2>Datasets</h2><hr />
+  {% include software-list.html items=datasets %}
+{% endif %}
+
+{% assign other = site.data.software.items | where_exp: "item", "item.kind != 'software' and item.kind != 'dataset'" | sort: "date" | reverse %}
+{% if other.size > 0 %}
+  <h2>Other</h2><hr />
+  {% include software-list.html items=other %}
+{% endif %}
