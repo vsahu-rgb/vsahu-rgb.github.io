@@ -21,7 +21,6 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-from datetime import date
 
 ORCID = "0009-0008-5790-1818"
 ZENODO_QUERY = 'metadata.creators.person_or_org.name:"Sahu, Vihaan"'
@@ -416,9 +415,8 @@ def figshare_items():
 
 def write(name, items):
     path = os.path.join(DATA_DIR, name)
-    payload = {"updated": date.today().isoformat(), "items": items}
     with open(path, "w", encoding="utf-8") as handle:
-        json.dump(payload, handle, ensure_ascii=False, indent=2)
+        json.dump({"items": items}, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
     return path
 
