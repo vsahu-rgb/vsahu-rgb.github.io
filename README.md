@@ -1,6 +1,9 @@
 # vsahu-rgb.github.io
 
-Personal academic website, built on [Academic Pages](https://academicpages.github.io).
+**Made using:** [Academic Pages](https://academicpages.github.io)  
+**Source repository:** [github.com/vsahu-rgb/vsahu-rgb.github.io](https://github.com/vsahu-rgb/vsahu-rgb.github.io)
+
+Personal academic website of Vihaan Sahu, built on [Academic Pages](https://academicpages.github.io).
 
 Two lists on the site are pulled in at build time instead of being edited by hand:
 
@@ -25,4 +28,8 @@ Then open http://localhost:4000. The Dockerfile and `docker-compose.yaml` are th
 
 ## Credits
 
-Built on [Academic Pages](https://github.com/academicpages/academicpages.github.io), which is a fork of [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/). Both are MIT licensed, see `LICENSE`.
+- **Academic Pages** — [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io)
+- **Minimal Mistakes** — [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) (Academic Pages is a fork of it)
+- **This site** — [vsahu-rgb/vsahu-rgb.github.io](https://github.com/vsahu-rgb/vsahu-rgb.github.io)
+
+Both upstream themes are MIT licensed, see `LICENSE`.
