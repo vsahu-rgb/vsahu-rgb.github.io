@@ -62,6 +62,23 @@ jobs:
           git add _data
           git commit -m "update publications and software from orcid, zenodo and figshare"
           git push || (git pull --rebase --autostash && git push) || echo "push failed, the build still uses the refreshed data"
+      - name: Keep scheduled workflow active
+        if: github.ref == 'refs/heads/main'
+        env:
+          KEEPALIVE_DAYS: 45
+        run: |
+          last_commit=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          age_days=$(( (now - last_commit) / 86400 ))
+          echo "last commit was ${age_days} day(s) ago"
+          if [ "$age_days" -lt "$KEEPALIVE_DAYS" ]; then
+            echo "no keepalive commit needed"
+            exit 0
+          fi
+          git config user.name "aurumz-rgb"
+          git config user.email "128013838+aurumz-rgb@users.noreply.github.com"
+          git commit --allow-empty -m "keep scheduled sync active"
+          git push || (git pull --rebase --autostash && git push) || echo "keepalive push failed"
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v6.0.0
@@ -87,7 +104,9 @@ jobs:
         uses: actions/deploy-pages@v5
 
   # GitHub disables scheduled workflows in a public repository after 60 days
-  # without activity, so the scheduled run re-enables the workflow each time.
+  # without repository activity. The build job pushes an empty keepalive commit
+  # after 45 days without one, and this job also re-enables the workflow while
+  # it is still active.
   keepalive:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
