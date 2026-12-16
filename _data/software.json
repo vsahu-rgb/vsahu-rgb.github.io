@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "title": "RCT-Reviewer: A Modernized, Standalone Tool for Automated Analysis of Clinical Trials (RCTs)",
+      "kind": "software",
+      "label": "Software",
+      "version": "4.0",
+      "year": 2026,
+      "date": "2026-12-15",
+      "doi": "10.5281/zenodo.20618338",
+      "url": "https://doi.org/10.5281/zenodo.20618338",
+      "repo": "https://github.com/aurumz-rgb/RCT-Reviewer",
+      "description": "Automatic synthesis of Randomized-controlled-trials (RCTs).",
+      "source": "zenodo"
+    },
+    {
       "title": "nos.tlplotR: Visualize Newcastle-Ottawa Scale Risk-of-Bias Assessments with 'nos-tlplot'",
       "kind": "software",
       "label": "Software",
@@ -154,19 +167,6 @@
       "url": "https://doi.org/10.5281/zenodo.20059448",
       "repo": "https://github.com/aurumz-rgb/RikaiCode",
       "description": "Advanced Repository Flattener, grade code quality (A+ to F), and visualize architecture. AI-powered analysis & security scanning.",
-      "source": "zenodo"
-    },
-    {
-      "title": "RCT-Reviewer: A Modernized, Standalone Tool for Automated Analysis of Clinical Trials (RCTs)",
-      "kind": "software",
-      "label": "Software",
-      "version": "3.1",
-      "year": 2026,
-      "date": "2026-08-14",
-      "doi": "10.5281/zenodo.20618338",
-      "url": "https://doi.org/10.5281/zenodo.20618338",
-      "repo": "https://github.com/aurumz-rgb/RCT-Reviewer",
-      "description": "Automatic synthesis of Randomized-controlled-trials (RCTs).",
       "source": "zenodo"
     },
     {

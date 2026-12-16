@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "Pegcetacoplan for geographic atrophy: Bridging the \"clinical relevance gap\" through precision medicine",
+      "type": "journal-article",
+      "year": 2027,
+      "date": "2027-03-01",
+      "venue": "Survey of Ophthalmology",
+      "doi": "10.1016/j.survophthal.2026.11.008",
+      "url": "https://doi.org/10.1016/j.survophthal.2026.11.008",
+      "authors": [
+        "Vihaan Sahu",
+        "Mohith Balakrishnan"
+      ],
+      "summary": "",
+      "category": "journal",
+      "citation": "Sahu, V., &amp; Balakrishnan, M. (2027). Pegcetacoplan for geographic atrophy: Bridging the \"clinical relevance gap\" through precision medicine. <i>Survey of Ophthalmology</i>. https://doi.org/10.1016/j.survophthal.2026.11.008"
+    },
+    {
       "title": "Simultaneous EEG–fMRI in major depressive disorder: A systematic review of brain networks, neurovascular coupling, and clinical correlates",
       "type": "journal-article",
       "year": 2027,
@@ -33,22 +49,6 @@
       "summary": "",
       "category": "journal",
       "citation": "Sahu, V., Balakrishnan, M., &amp; Jetty, D. R. (2026). Natalizumab treatment continuum in RRMS: a systematic review and meta-analysis of cessation risks and dosing strategies. <i>Neurological Sciences</i>. https://doi.org/10.1007/s10072-026-09579-z"
-    },
-    {
-      "title": "Pegcetacoplan for geographic atrophy: Bridging the \"clinical relevance gap\" through precision medicine",
-      "type": "journal-article",
-      "year": 2026,
-      "date": "2026-11-01",
-      "venue": "Survey of Ophthalmology",
-      "doi": "10.1016/j.survophthal.2026.11.008",
-      "url": "https://doi.org/10.1016/j.survophthal.2026.11.008",
-      "authors": [
-        "Vihaan Sahu",
-        "Mohith Balakrishnan"
-      ],
-      "summary": "",
-      "category": "journal",
-      "citation": "Sahu, V., &amp; Balakrishnan, M. (2026). Pegcetacoplan for geographic atrophy: Bridging the \"clinical relevance gap\" through precision medicine. <i>Survey of Ophthalmology</i>. https://doi.org/10.1016/j.survophthal.2026.11.008"
     },
     {
       "title": "Preserving a decade of machine-learning validity across a ground-up refactoring: a five-tier automated validation of RCT-Reviewer, an independent modernization of RobotReviewer",
