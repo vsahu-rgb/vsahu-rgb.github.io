@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "title": "RCT-Reviewer Validation Harness",
+      "kind": "software",
+      "label": "Software",
+      "version": "4.0",
+      "year": 2026,
+      "date": "2026-12-16",
+      "doi": "10.5281/zenodo.22260983",
+      "url": "https://doi.org/10.5281/zenodo.22260983",
+      "repo": "https://github.com/RCT-Reviewer/Validation",
+      "description": "A reproducible validation harness for RCT-Reviewer v4.0 that evaluates predictive validity, live NumPy CNN/ptyp ensemble reproduction, Risk-of-Bias pipeline fidelity, PDF parser robustness, and external human-referenced validation with a source/parser control experiment.",
+      "source": "zenodo"
+    },
+    {
       "title": "RCT-Reviewer: A Modernized, Standalone Tool for Automated Analysis of Clinical Trials (RCTs)",
       "kind": "software",
       "label": "Software",
@@ -89,19 +102,6 @@
       "url": "https://doi.org/10.5281/zenodo.23018089",
       "repo": null,
       "description": "Systematic reviews are the backbone of evidence synthesis, yet manual full-text screening and data extraction remain severe bottlenecks.",
-      "source": "zenodo"
-    },
-    {
-      "title": "RCT-Reviewer Validation Harness",
-      "kind": "software",
-      "label": "Software",
-      "version": "2.0",
-      "year": 2026,
-      "date": "2026-09-08",
-      "doi": "10.5281/zenodo.22260983",
-      "url": "https://doi.org/10.5281/zenodo.22260983",
-      "repo": "https://github.com/RCT-Reviewer/Validation",
-      "description": "A reproducible validation harness for RCT-Reviewer that bridges the original 2017 RobotReviewer implementation and the 2026 RCT-Reviewer refactoring.",
       "source": "zenodo"
     },
     {
